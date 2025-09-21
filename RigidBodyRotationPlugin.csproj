@@ -1,0 +1,21 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net40</TargetFramework>
+    <AssemblyName>RigidBodyRotationPlugin</AssemblyName>
+    <RootNamespace>RigidBodyRotationPlugin</RootNamespace>
+    <OutputType>Library</OutputType>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!-- 引用 PMXEditor 提供的 DLL，请修改路径为你的 PMXEditor 实际安装目录 -->
+    <Reference Include="PEPlugin">
+      <HintPath>Lib\PEPlugin\PEPlugin.dll</HintPath>
+    </Reference>
+    <Reference Include="PmxEditor">
+      <HintPath>Lib\System\PmxEditorLib.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Windows.Forms" />
+  </ItemGroup>
+
+</Project>
